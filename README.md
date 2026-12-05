@@ -26,13 +26,6 @@ The extension follows the VS Code display language. To switch between English an
 
 To browse the guides offline from the installed extension, choose **Open User Guide** in the STWeave panel. It opens the guide in your display language. Use the language link at the top or follow the link to the contributing guide.
 
-## Moving from CODESYS Git 0.9.1
-
-1. If a merge is in progress in 0.9.1, finish sending its verified result to Source Control and commit before switching. Record the path to the Result folder that contains `completion.json`. Keep that folder intact.
-2. Install STWeave from the VSIX. In Extensions, find **CODESYS Git** (version 0.9.1), disable it and reload the window. VS Code installs `ruslanzb.stweave` separately. It has its own commands and workspace state.
-3. Open the same Git repository. In **STWeave → Choose CODESYS Project**, select your saved `.project` again.
-4. To read a saved 0.9.1 Result, choose **Additional Actions → Result** and select the folder containing `completion.json`. After the report is verified, **Open Copy in CODESYS** creates a separate inspection copy. Sending a merge to Source Control requires the association STWeave records during its own Apply. To stage an earlier result, finish the transfer in 0.9.1 or start a fresh merge in STWeave from a clean repository.
-
 ## Try your first merge
 
 Open PowerShell in the extracted source directory. Use an existing parent directory and a fresh destination name for each run.
