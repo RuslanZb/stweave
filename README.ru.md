@@ -79,4 +79,4 @@ git status --short
 
 Исходный репозиторий — [RuslanZb/stweave](https://github.com/RuslanZb/stweave). В ZIP с исходниками `vscode/` содержит расширение, `vscode/backend/` — используемый backend, `demo/` — пример, `tests/` — автономные проверки. Команды для тестов, пересборки VSIX и подготовки изменений приведены в [руководстве для участников](CONTRIBUTING.ru.md). Copyright (c) 2026 Ruslan Zubairov. Полный текст лицензии находится в `LICENSE` в ZIP и в `LICENSE.txt` в установленном расширении.
 
-Спасибо OpenAI Codex за помощь в разработке и тестировании STWeave.
+Спасибо [OpenAI Codex](https://github.com/codex) за помощь в разработке и тестировании STWeave.

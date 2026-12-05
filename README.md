@@ -79,4 +79,4 @@ The first priority is to use those reports to improve everyday ST reviews and me
 
 The source repository is [RuslanZb/stweave](https://github.com/RuslanZb/stweave). In the source ZIP, `vscode/` contains the extension, `vscode/backend/` the backend it uses, `demo/` the example and `tests/` the standalone tests. See [Contributing](CONTRIBUTING.md) to test, rebuild the VSIX or propose changes. Copyright (c) 2026 Ruslan Zubairov. The full license is in `LICENSE` in the source ZIP and `LICENSE.txt` in the installed extension.
 
-Thanks to OpenAI Codex for help developing and testing STWeave.
+Thanks to [OpenAI Codex](https://github.com/codex) for help developing and testing STWeave.
