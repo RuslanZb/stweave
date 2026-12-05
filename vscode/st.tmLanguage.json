@@ -1,0 +1,57 @@
+{
+    "name": "Structured Text (STWeave)",
+    "scopeName": "source.stweave-st",
+    "patterns": [
+        {
+            "name": "comment.line.double-slash.st",
+            "match": "//.*$"
+        },
+        {
+            "name": "comment.block.st",
+            "begin": "\\(\\*",
+            "end": "\\*\\)"
+        },
+        {
+            "name": "string.quoted.single.st",
+            "begin": "'",
+            "end": "'",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.st",
+                    "match": "\\$."
+                }
+            ]
+        },
+        {
+            "name": "string.quoted.double.st",
+            "begin": "\"",
+            "end": "\"",
+            "patterns": [
+                {
+                    "name": "constant.character.escape.st",
+                    "match": "\\$."
+                }
+            ]
+        },
+        {
+            "name": "keyword.control.st",
+            "match": "(?i)\\b(IF|THEN|ELSIF|ELSE|END_IF|CASE|OF|END_CASE|FOR|TO|BY|DO|END_FOR|WHILE|END_WHILE|REPEAT|UNTIL|END_REPEAT|RETURN|EXIT|CONTINUE)\\b"
+        },
+        {
+            "name": "storage.type.st",
+            "match": "(?i)\\b(PROGRAM|FUNCTION_BLOCK|FUNCTION|METHOD|ACTION|PROPERTY|INTERFACE|TYPE|STRUCT|END_STRUCT|END_TYPE|VAR(?:_(?:INPUT|OUTPUT|IN_OUT|GLOBAL|TEMP|STAT|EXTERNAL))?|END_VAR|BOOL|[U]?SINT|[U]?INT|[U]?DINT|[U]?LINT|L?REAL|BYTE|WORD|DWORD|LWORD|L?TIME|W?STRING|ARRAY)\\b"
+        },
+        {
+            "name": "keyword.operator.st",
+            "match": "(?i)\\b(AND|OR|XOR|NOT|MOD)\\b"
+        },
+        {
+            "name": "constant.language.st",
+            "match": "(?i)\\b(TRUE|FALSE)\\b"
+        },
+        {
+            "name": "constant.numeric.st",
+            "match": "\\b[0-9][0-9_]*(?:\\.[0-9_]+)?\\b"
+        }
+    ]
+}

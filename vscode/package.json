@@ -1,0 +1,225 @@
+{
+    "name": "stweave",
+    "displayName": "STWeave",
+    "description": "%description%",
+    "version": "0.9.2",
+    "publisher": "ruslanzb",
+    "engines": {
+        "vscode": "^1.105.0"
+    },
+    "categories": [
+        "Other"
+    ],
+    "keywords": [
+        "codesys",
+        "structured text",
+        "plc",
+        "iec 61131-3",
+        "git",
+        "merge",
+        "version control",
+        "industrial automation"
+    ],
+    "main": "./extension.js",
+    "extensionKind": [
+        "ui"
+    ],
+    "capabilities": {
+        "untrustedWorkspaces": {
+            "supported": false
+        },
+        "virtualWorkspaces": {
+            "supported": false
+        }
+    },
+    "contributes": {
+        "viewsContainers": {
+            "activitybar": [
+                {
+                    "id": "stweave",
+                    "title": "STWeave",
+                    "icon": "codesys.svg"
+                }
+            ]
+        },
+        "views": {
+            "stweave": [
+                {
+                    "id": "stweave.workflow",
+                    "name": "%workflow.name%"
+                }
+            ]
+        },
+        "commands": [
+            {
+                "command": "stweave.chooseProject",
+                "title": "%stweave.chooseProject.title%",
+                "category": "STWeave",
+                "icon": "$(folder-opened)"
+            },
+            {
+                "command": "stweave.showChanges",
+                "title": "%stweave.showChanges.title%",
+                "category": "STWeave",
+                "icon": "$(diff)"
+            },
+            {
+                "command": "stweave.stageReviewed",
+                "title": "%stweave.stageReviewed.title%",
+                "category": "STWeave",
+                "icon": "$(add)"
+            },
+            {
+                "command": "stweave.attributeTemplate",
+                "title": "%stweave.attributeTemplate.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.configure",
+                "title": "%stweave.configure.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.refresh",
+                "title": "%stweave.refresh.title%",
+                "category": "STWeave",
+                "icon": "$(refresh)"
+            },
+            {
+                "command": "stweave.base",
+                "title": "%stweave.base.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.export",
+                "title": "%stweave.export.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.gitExport",
+                "title": "%stweave.gitExport.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.mergeBranch",
+                "title": "%stweave.mergeBranch.title%",
+                "category": "STWeave",
+                "icon": "$(git-merge)"
+            },
+            {
+                "command": "stweave.prepareMerge",
+                "title": "%stweave.prepareMerge.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.startMerge",
+                "title": "%stweave.startMerge.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.transferResult",
+                "title": "%stweave.transferResult.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.promote",
+                "title": "%stweave.promote.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.diffReport",
+                "title": "%stweave.diffReport.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.createDraft",
+                "title": "%stweave.createDraft.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.selectDraft",
+                "title": "%stweave.selectDraft.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.review",
+                "title": "Review",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.reviewReport",
+                "title": "%stweave.reviewReport.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.apply",
+                "title": "Apply",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.result",
+                "title": "Result",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.openCopy",
+                "title": "%stweave.openCopy.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.log",
+                "title": "%stweave.log.title%",
+                "category": "STWeave"
+            },
+            {
+                "command": "stweave.userGuide",
+                "title": "%stweave.userGuide.title%",
+                "category": "STWeave",
+                "icon": "$(book)"
+            }
+        ],
+        "viewsWelcome": [
+            {
+                "view": "stweave.workflow",
+                "contents": "%workflow.welcome%"
+            }
+        ],
+        "menus": {
+            "view/title": [
+                {
+                    "command": "stweave.refresh",
+                    "when": "view == stweave.workflow",
+                    "group": "navigation"
+                }
+            ]
+        },
+        "languages": [
+            {
+                "id": "stweave-st",
+                "aliases": [
+                    "Structured Text (STWeave)",
+                    "STWeave ST"
+                ],
+                "extensions": [
+                    ".st"
+                ]
+            }
+        ],
+        "grammars": [
+            {
+                "language": "stweave-st",
+                "scopeName": "source.stweave-st",
+                "path": "./st.tmLanguage.json"
+            }
+        ]
+    },
+    "license": "MIT",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/RuslanZb/stweave.git"
+    },
+    "bugs": {
+        "url": "https://github.com/RuslanZb/stweave/issues"
+    },
+    "homepage": "https://github.com/RuslanZb/stweave"
+}
