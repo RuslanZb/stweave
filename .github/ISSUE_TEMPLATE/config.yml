@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Report a vulnerability privately / Конфиденциально сообщить об уязвимости
+    url: https://github.com/RuslanZb/stweave/security/advisories/new
+    about: Send security details directly to the maintainer / Передать сведения об уязвимости владельцу проекта
